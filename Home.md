@@ -4,7 +4,7 @@ Welcome to the ReCommended-Extension wiki!
 
 ## Redundant assertions
 
-- Analyzes the assertion statements and highlights them if the assertion can be removed. [show more...](Analyzers\Redundant Assertions)
+- Analyzes the assertion statements and highlights them if the assertion can be removed. [show more...](Redundant-Assertions)
 
 ## Annotations
 - Analyzes not allowed, missing, or redundant usages of the `[NotNull]` and `[CanBeNull]` annotations.
