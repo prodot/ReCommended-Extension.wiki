@@ -1,5 +1,3 @@
-## Redundant Assertion
-
 If known at some point that x is not `null`, highlight the assertion as redundant:
 - `Debug.Assert(x != null)`
 - `Contract.Assert(x != null)`
