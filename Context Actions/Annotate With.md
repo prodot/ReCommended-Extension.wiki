@@ -1,5 +1,3 @@
-# Add annotation
-
 Context action   |When suggested   |Applies to   
 ---|---
 Annotate with `[ItemNotNull]`|type is `IEnumerable<T>` (or descendant) or type is `Task<T>` or `Lazy<T>` and `T` is a reference type|methods, parameters, properties, delegates, fields

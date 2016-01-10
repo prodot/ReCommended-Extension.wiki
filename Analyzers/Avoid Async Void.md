@@ -1,5 +1,3 @@
-# Avoid "async void"
-
 Show a warning when `async void` is used inappropriately. The following table summarizes the analysis rules:
 
    |usages found   |usages not found

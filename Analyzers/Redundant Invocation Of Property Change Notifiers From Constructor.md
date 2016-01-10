@@ -1,5 +1,3 @@
-# Redundant invocation of property change notifiers from class constructors
-
 Show a warning when a method annotated with the `[NotifyPropertyChangedInvocator]` attribute is invoked from the class constructor.
 
 :bulb: The quick-fix is available to remove the invocation.
