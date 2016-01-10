@@ -1,0 +1,21 @@
+# Avoid "async void"
+
+Show a warning when `async void` is used inappropriately. The following table summarizes the analysis rules:
+
+   |usages found   |usages not found
+---|---|---
+public surface methods|show warning|show warning if not annotated with `[UsedImplicitly]`
+non-public surface methods|show warning if any non-direct event handler usage exists|
+inherited methods*|show warning|show warning
+
+\* overriding or implementing interface member
+
+## Quick Fixes
+- Use `async Task` for `async void` methods
+- Remove the `async` modifier for lambda and anonymous method expressions
+
+## Known Issues
+- indirect event targets are not detected
+- Command pattern with the async "Execute" method is not (yet) detected
+
+:bulb: The analyzer can be deactivated in the ReSharper Options dialog. Just set the corresponding inspection severity to "Do not show".
