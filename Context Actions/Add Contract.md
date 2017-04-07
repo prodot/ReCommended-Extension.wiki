@@ -54,12 +54,18 @@ The contracts are added to the contract class. The contract class and correspond
 ### Expression-bodied members
 
 - Expression-bodied methods (incl. the "contact invariant" methods);
+- expression-bodied constructors;
 - expression-bodied operators;
-- expression-bodied properties (and indexers)
+- expression-bodied properties (and indexers);
+- properties (and indexers) with expression-bodied getters and setters;
 
 are currently not supported.
 
 **Workaround**: manually convert the member to use the statement body.
+
+### Local functions
+
+Local functions are currently not supported.
 
 ### Creating contract class for generic abstract class or generic interface
 

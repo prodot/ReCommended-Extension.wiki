@@ -19,8 +19,8 @@ Welcome to the ReCommended-Extension wiki!
 - Analyzes the `catch` clauses and highlights exceptions that should never be caught. [show more...](Uncatchable-Exceptions)
 
 ## "async void" methods
-- Analyzes the "async void" methods and highlights when used inappropriately.
-- Analyzes the "async" lambda expressions (and anonymous methods) as well that return `void`.
+- Analyzes the "async void" methods and local functions and highlights when used inappropriately.
+- Analyzes the "async" lambda expressions (and anonymous methods as well) that return `void`.
 
 [show more...](Avoid-Async-Void)
 
