@@ -40,10 +40,14 @@ The warning is not displayed for the unit test projects.
 
 **Note**: currently only MS-Test projects are identified as unit test projects.
 
+# Local Suppressions
+
+Shows a warning when the ReSharper inspection is suppressed within a member body (as a code comment). A method- or type-level suppression should be used instead. This also enforces to write a justification.
+
 # Simultaneously Used [Pure] and [MustUseReturnValue]
 
 Highlights both annotations.
 
 :bulb: The quick-fix is available to remove each annotation.
 
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog. Just set the corresponding inspection severity to "Do not show".
+:bulb: The analyzer can be deactivated in the ReSharper Options dialog.

@@ -12,8 +12,8 @@ inherited methods*|show warning|show warning
 - Use `async Task` for `async void` methods and local functions
 - Remove the `async` modifier for lambda and anonymous method expressions
 
-## Known Issues
+## Current Limitations
 - indirect event targets are not detected
 - Command pattern with the async "Execute" method is not (yet) detected
 
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog. Just set the corresponding inspection severity to "Do not show".
+:bulb: The analyzer can be deactivated in the ReSharper Options dialog.

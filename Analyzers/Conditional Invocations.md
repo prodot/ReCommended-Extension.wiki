@@ -18,4 +18,4 @@ Conditional methods become **always** highlighted, e.g.
 - if the current configuration is DEBUG:
  - the `Debug.Assert` statements are highlighted by this extension with the message "Method invocation will be skipped if the 'DEBUG' condition is not defined."
 
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog. Just set the corresponding inspection severity to "Do not show".
+:bulb: The analyzer can be deactivated in the ReSharper Options dialog.

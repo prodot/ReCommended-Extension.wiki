@@ -1,12 +1,13 @@
 Welcome to the ReCommended-Extension wiki!
 
-# Analyzers
+# C# Analyzers
 
-## Redundant assertions
+### Redundant assertions
 
 - Analyzes the assertion statements and highlights them if the assertion can be removed. [show more...](Redundant-Assertions)
 
-## Annotations
+### Annotations
+
 - Analyzes not allowed, missing, or redundant usages of the `[NotNull]` and `[CanBeNull]` annotations.
 - Analyzes not allowed `[ItemNotNull]` annotations.
 - Analyzes `[SuppressMessage]` annotations without justifications.
@@ -14,32 +15,64 @@ Welcome to the ReCommended-Extension wiki!
 
 [show more...](Annotations)
 
-## Exceptions
+### Exceptions
+
 - Analyzes the `throw` statements and highlights exceptions that should never be thrown. [show more...](Unthrowable-Exceptions)
 - Analyzes the `catch` clauses and highlights exceptions that should never be caught. [show more...](Uncatchable-Exceptions)
+- Analyzes whether exceptions are thrown in unexpected locations. [show more...](Throw-Exceptions-In-Unexpected-Locations)
+- Analyzes when `Exception` is caught without declaring the exception variable. [show more...](Catch-Clause-Without-Variable)
 
-## "async void" methods
+### `async void` methods
+
 - Analyzes the "async void" methods and local functions and highlights when used inappropriately.
 - Analyzes the "async" lambda expressions (and anonymous methods as well) that return `void`.
 
 [show more...](Avoid-Async-Void)
 
-## Conditional methods and attributes
+### Array initializations
+
+- Suggests to use `Array.Empty<T>()` to reuse the immutable instance. [show more...](Empty-Array-Initialization)
+- Suggest to use `new T[n]` to improve the code readability, where _n_ is the element count. [show more...](Array-With-Default-Values-Initialization)
+
+### Initialization of `ArgumentException` (or descendant) objects
+
+- Analyzes whether parameter names are passed where the `message` argument is expected. [show more...](Argument-Exception-Constructor-Argument)
+
+### Locks
+
+- Analyzes the `lock` statements and warns when objects with weak identities are used. [show more...](Locks-On-Objects-With-Weak-Identities)
+- Analyzes whether `yield return` statement is used inside the `lock` block. [show more...](Yield-Return-Inside-Lock)
+
+### Redundant `Invoke` usages
+
+- Analyzes whether `Invoke` can be omitted for delegate types. [show mode...](Delegate-Invoke)
+
+### Conditional methods and attributes
 
 - Dims the method invocations if the method has the `[Conditional]` annotation, e.g. `Debug.Assert(...)`.
 - Dims the attribute usage if the attribute class has the `[Conditional]` annotation, e.g. `[SuppressMessage]`.
 
 [show more...](Conditional-Invocations)
 
-## Redundant invocations
+### Regions
+
+- Analyzes if `#region` scopes are overused. [show more...](Region-Clutter)
+
+### Redundant invocations
+
 - Analyzes the invocation of methods annotated with `[NotifyPropertyChangedInvocator]` from the class constructor. [show more...](Redundant-Invocation-Of-Property-Change-Notifiers-From-Constructor)
 
-# Context Actions
+# C# Context Actions
 
-## Add code contract
+### Set language injection
+
+- Puts the C# comment to indicate that the next string literal contains a piece of code written in one of the programming languages supported by ReSharper (e.g. JSON, XML, CSS, HTML, regular expression, etc.) [show more...](Set-Language-Injection)
+
+### Add code contract
+
 - Suggests to add code contracts for commonly used scenarios. [show more...](Add-Contract)
 
-## Annotate with
+### Annotate with
 
 - `[ItemNotNull]`
 - `[Pure]`
@@ -49,8 +82,16 @@ Welcome to the ReCommended-Extension wiki!
 
 [show more...](Annotate-With)
 
-## Configure the `await` expression
+### Configure the `await` expression
+
 - Suggests to add `.ConfigureAwait(false)`. [show more...](Add-Configure-Await)
 
-## Remove inline assertion
+### Remove inline assertion
+
 - Suggests to remove the `AssertNotNull` expression. [show more...](Remove-Inline-Assertion)
+
+# XAML Analyzers
+
+### Binding expressions
+
+- Checks binding expressions without explicitly set `Mode`. [show more...](XAML-Binding-Without-Mode)

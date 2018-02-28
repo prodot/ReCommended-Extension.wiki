@@ -1,0 +1,17 @@
+Suggest to use `Array.Empty<T>()` method to reuse the immutable instance.
+
+## Applies to
+
+- `new T[] { }` expressions
+- `new T[0]` expressions
+- `T[] variable = { }` variable or type field declaration with initialization
+- `T[] Property { get; } = { };` auto property declaration with initialization
+- `T[] Property { get; set; } = { };` auto property declaration with initialization
+
+:bulb: The quick-fix is available to replace the initialization.
+
+## Note
+
+The analyzer is only active if the used framework has the [`Array.Empty<T>()`](https://docs.microsoft.com/en-us/dotnet/api/system.array.empty) method.
+
+:bulb: The analyzer can be deactivated in the ReSharper Options dialog.

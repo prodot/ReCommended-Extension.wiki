@@ -14,4 +14,4 @@ If known at some point that x is not `null`, highlight the assertion as redundan
 - the method is annotated with `[NotNull]`
 - the method is annotated with `[DebuggerStepThrough]`
 
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog. Just set the corresponding inspection severity to "Do not show".
+:bulb: The analyzer can be deactivated in the ReSharper Options dialog.

@@ -147,4 +147,4 @@ The analyzer discourages throwing of some .NET Framework exceptions.
 
 **Note**: Please feel free to raise an issue if you mean that some exceptions are missing or were incorrectly put in the list.
 
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog. Just set the corresponding inspection severity to "Do not show".
+:bulb: The analyzer can be deactivated in the ReSharper Options dialog.

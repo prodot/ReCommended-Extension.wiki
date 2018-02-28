@@ -49,7 +49,7 @@ parameters|as preconditions for input and `ref` parameters and post-conditions f
 
 The contracts are added to the contract class. The contract class and corresponding annotations (both ways) are added if missing.
 
-## Known Issues
+## Current Limitations
 
 ### Expression-bodied members
 
