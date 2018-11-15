@@ -22,6 +22,11 @@ Welcome to the ReCommended-Extension wiki!
 - Analyzes whether exceptions are thrown in unexpected locations. [show more...](Throw-Exceptions-In-Unexpected-Locations)
 - Analyzes when `Exception` is caught without declaring the exception variable. [show more...](Catch-Clause-Without-Variable)
 
+### `await` expressions
+
+- Analyzes whether the `async`/`await` keywords are redundant. [show more...](Redundant-Async-Await)
+- Analyzes whether adding `.ConfigureAwait(false)` is recommended. [show more...](Redundant-Captured-Context)
+
 ### `async void` methods
 
 - Analyzes the "async void" methods and local functions and highlights when used inappropriately.
@@ -31,8 +36,8 @@ Welcome to the ReCommended-Extension wiki!
 
 ### Array initializations
 
-- Suggests to use `Array.Empty<T>()` to reuse the immutable instance. [show more...](Empty-Array-Initialization)
-- Suggest to use `new T[n]` to improve the code readability, where _n_ is the element count. [show more...](Array-With-Default-Values-Initialization)
+- Suggests using `Array.Empty<T>()` to reuse the immutable instance. [show more...](Empty-Array-Initialization)
+- Suggests using `new T[n]` to improve the code readability, where _n_ is the element count. [show more...](Array-With-Default-Values-Initialization)
 
 ### Initialization of `ArgumentException` (or descendant) objects
 
@@ -54,13 +59,14 @@ Welcome to the ReCommended-Extension wiki!
 
 [show more...](Conditional-Invocations)
 
+### Constructors
+
+- Suggests using more appropriate visibility for `internal` constructors in abstract classes. [show more...](Internal-Constructors-in-Abstract-Classes)
+- Analyzes the invocation of methods annotated with `[NotifyPropertyChangedInvocator]` from the class constructor. [show more...](Redundant-Invocation-Of-Property-Change-Notifiers-From-Constructor)
+
 ### Regions
 
 - Analyzes if `#region` scopes are overused. [show more...](Region-Clutter)
-
-### Redundant invocations
-
-- Analyzes the invocation of methods annotated with `[NotifyPropertyChangedInvocator]` from the class constructor. [show more...](Redundant-Invocation-Of-Property-Change-Notifiers-From-Constructor)
 
 # C# Context Actions
 
@@ -70,7 +76,7 @@ Welcome to the ReCommended-Extension wiki!
 
 ### Add code contract
 
-- Suggests to add code contracts for commonly used scenarios. [show more...](Add-Contract)
+- Suggests adding code contracts for commonly used scenarios. [show more...](Add-Contract)
 
 ### Annotate with
 
@@ -84,7 +90,7 @@ Welcome to the ReCommended-Extension wiki!
 
 ### Configure the `await` expression
 
-- Suggests to add `.ConfigureAwait(false)`. [show more...](Add-Configure-Await)
+- Suggests adding `.ConfigureAwait(false)`. [show more...](Add-Configure-Await)
 
 ### Remove inline assertion
 

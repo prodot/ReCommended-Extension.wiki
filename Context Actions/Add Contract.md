@@ -1,4 +1,4 @@
-# Suggests to add code contracts for commonly used scenarios
+# Suggests adding code contracts for commonly used scenarios
 
 ## Commonly used contracts
 Context action   |When suggested   

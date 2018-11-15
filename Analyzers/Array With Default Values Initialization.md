@@ -1,4 +1,4 @@
-Suggest to use `new T[n]` to improve the code readability, where _n_ is the element count.
+Suggest using `new T[n]` to improve the code readability, where _n_ is the element count.
 
 ## Applies to
 

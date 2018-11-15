@@ -1,4 +1,4 @@
-# Suggests to remove the inline assertion
+# Suggests removing the inline assertion
 
 Remove invocation of the *inline assertion* method. Such a method is determined when all the conditions are met:
 

@@ -1,4 +1,4 @@
-Show a suggestion when the Invoke method is used on delegate types.
+Show a suggestion when the `Invoke` method is used on delegate types.
 
 ## Quick Fix
 - Remove the `Invoke`

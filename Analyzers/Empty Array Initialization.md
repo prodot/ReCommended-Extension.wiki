@@ -1,4 +1,4 @@
-Suggest to use `Array.Empty<T>()` method to reuse the immutable instance.
+Suggest using `Array.Empty<T>()` method to reuse the immutable instance.
 
 ## Applies to
 
