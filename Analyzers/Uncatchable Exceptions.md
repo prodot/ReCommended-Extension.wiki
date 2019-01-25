@@ -29,6 +29,7 @@ The analyzer discourages catching of some .NET Framework exceptions.
 - `System.Data.StrongTypingException`
 - `System.Data.SyntaxErrorException`
 - `System.Data.VersionNotFoundException`
+- `System.Diagnostics.Contracts.ContractException`
 - `System.DuplicateWaitObjectException`
 - `System.FieldAccessException`
 - `System.IndexOutOfRangeException`

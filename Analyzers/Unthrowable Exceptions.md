@@ -103,6 +103,9 @@ The analyzer discourages throwing of some .NET Framework exceptions.
 - `System.TypeLoadException`
 - `System.TypeUnloadedException`
 
+## The exception should only be thrown by the compression engine.
+- `System.IO.Compression.ZLibException`
+
 ## The exception should only be thrown by the MEF API.
 - `System.ComponentModel.Composition.ChangeRejectedException`
 - `System.ComponentModel.Composition.CompositionContractMismatchException`
