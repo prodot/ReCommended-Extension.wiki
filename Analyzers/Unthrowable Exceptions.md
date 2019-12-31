@@ -84,7 +84,9 @@ The analyzer discourages throwing of some .NET Framework exceptions.
 - `System.RankException`
 - `System.Resources.MissingManifestResourceException`
 - `System.Resources.MissingSatelliteAssemblyException`
+- `System.Runtime.AmbiguousImplementationException`
 - `System.Runtime.CompilerServices.RuntimeWrappedException`
+- `System.Runtime.CompilerServices.SwitchExpressionException`
 - `System.Runtime.InteropServices.ExternalException`
 - `System.Runtime.InteropServices.InvalidComObjectException`
 - `System.Runtime.InteropServices.InvalidOleVariantTypeException`

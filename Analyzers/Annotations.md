@@ -1,19 +1,25 @@
 # Nullability Analysis
-## Pessimistic Analysis Mode
+
+## When Nullable Annotation Context is Enabled
+
+Renders any usage of `[NotNull]`, `[CanBeNull]`, `[ItemNotNull]`, `[ItemCanBeNull]` as redundant and shows a suggestion to remove it.
+
+## When Nullable Annotation Context is not Enabled
+### Pessimistic Analysis Mode
 > when entity doesn't have explicit [NotNull] attribute
 
-Member   |No annotation   |Annotated with `[NotNull]`   |Annotated with `[CanBeNull]`   
----|---|---|---
+Member|No annotation|Annotated with `[NotNull]`|Annotated with `[CanBeNull]`
+:-|:-|:-|:-
 Inherited members*||not allowed :bulb:|not allowed :bulb:
 Iterator methods (not inherited*)|`[NotNull]` is missing||not allowed :bulb:
 Async methods (not inherited*)||redundant :bulb:|not allowed :bulb:
 Other members (not inherited*, reference-type declaration) and reference-type parameters|||redundant :bulb:
 
-## Optimistic Analysis Mode
+### Optimistic Analysis Mode
 > when explicitly marked with [CanBeNull] attribute, or checked for 'null'
 
-Member   |No annotation   |Annotated with `[NotNull]`   |Annotated with `[CanBeNull]`   
----|---|---|---
+Member|No annotation|Annotated with `[NotNull]`|Annotated with `[CanBeNull]`   
+:-|:-|:-|:-
 Inherited members*||not allowed :bulb:|not allowed :bulb:
 Iterator methods (not inherited*)|`[NotNull]` is missing||not allowed :bulb:
 Async methods (not inherited*)||redundant :bulb:|not allowed :bulb:
@@ -23,11 +29,11 @@ Other members (not inherited*, reference-type declaration) and reference-type pa
 
 :bulb: The quick-fix is available to remove the annotation.
 
-# Element (Value) Nullability Analysis
+### Element (Value) Nullability Analysis
 
 The `[ItemNotNull]` annotation is not allowed, if:
 - the member overrides a virtual member or implements an interface member
-- the type is not an `IEnumerable<T>` or its descendant, a `Task<T>`, or a `Lazy<T>`
+- the type is not an `IEnumerable<T>` (or any type, which implements it), a `Task<T>`, a `ValueTask<T>`, or a `Lazy<T>`
 - the element type `T` is not a reference type
 
 :bulb: The quick-fix is available to remove the annotation.
@@ -38,7 +44,7 @@ Shows a warning when the `Justification` property is missing (or empty) in the `
 
 The warning is not displayed for the unit test projects.
 
-**Note**: currently only MS-Test projects are identified as unit test projects.
+**Note**: currently only MS-Test, NUnit, and xUnit projects are identified as unit test projects.
 
 # Local Suppressions
 

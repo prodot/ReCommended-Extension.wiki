@@ -22,8 +22,4 @@ Highlights the `async`, `await` keywords as well as the corresponding `Configure
 - The quick-fix inserts the `return` statement when non-expression-bodied methods are used.
 - The quick-fix also add the `[NotNull]` annotations (methods only) if annotations are active and the method is non-overriding or implementing interface method.
 
-## Current Limitations
-
-- Only `Task` and `Task<T>` methods are supported.
-
 :bulb: The analyzer can be deactivated in the ReSharper Options dialog.

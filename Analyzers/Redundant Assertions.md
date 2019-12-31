@@ -5,7 +5,7 @@ If known at some point that x is not `null`, highlight the assertion as redundan
 
 :bulb: The context action is always available to remove the assertion.
 
-\* The so-called *inline assertion* is determined when all the conditions are met:
+\* The *inline assertion* is determined when all the conditions are met:
 
 - the method name starts with "AssertNotNull"
 - the method is an extension method

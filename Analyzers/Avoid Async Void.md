@@ -1,7 +1,7 @@
 Show a warning when `async void` is used inappropriately. The following table summarizes the analysis rules:
 
-where   |usages found   |usages not found
----|---|---
+where|usages found|usages not found
+:-|:-|:-
 public surface methods|show warning|show warning if not annotated with `[UsedImplicitly]`
 non-public surface methods|show warning if any non-direct event handler usage exists|
 inherited methods*|show warning|show warning

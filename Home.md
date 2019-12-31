@@ -2,6 +2,12 @@ Welcome to the ReCommended-Extension wiki!
 
 # C# Analyzers
 
+## Nullable Reference Types (C# 8.0)
+
+- automatically injects ReSharper annotations (`[NotNull]`, `[CanBeNull]`, etc.) when the nullable annotation context is enabled.
+ 
+[show more...](Nullable-Reference-Types)
+
 ### Redundant assertions
 
 - Analyzes the assertion statements and highlights them if the assertion can be removed. [show more...](Redundant-Assertions)
@@ -47,6 +53,10 @@ Welcome to the ReCommended-Extension wiki!
 
 - Analyzes the `lock` statements and warns when objects with weak identities are used. [show more...](Locks-On-Objects-With-Weak-Identities)
 - Analyzes whether `yield return` statement is used inside the `lock` block. [show more...](Yield-Return-Inside-Lock)
+
+### Null-coalescing assignments
+
+- Suggests using the `??=` operator. [show more...](Null-Coalescing-Assignment)
 
 ### Redundant `Invoke` usages
 

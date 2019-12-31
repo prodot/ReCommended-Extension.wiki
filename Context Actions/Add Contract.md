@@ -1,8 +1,10 @@
 # Suggests adding code contracts for commonly used scenarios
 
+_Note:_ adding code contracts is not suggested anymore when nullable reference types (C# 8.0) are enabled.
+
 ## Commonly used contracts
-Context action   |When suggested   
----|---
+Context action|When suggested
+:-|:-
 Add contract: `x ≠ null`*|x is nullable
 Add contract: `x.Count > 0`|x is `ICollection<T>`
 Add contract: `x.All(item => item ≠ null)`**|x is `ICollection<T>` and `T` is nullable
@@ -34,8 +36,8 @@ Add contract: `x ≠ (U)IntPtr.Zero`|x is `IntPtr` or `UIntPtr`
 
 ## Applies to
 
-If suggested on   |Applied   
----|---
+If suggested on|Applied
+:-|:-
 non-static fields|in the object invariant method*
 non-auto properties|as preconditions for setters and post-conditions for getters
 non-static auto properties|in the object invariant method*

@@ -46,6 +46,8 @@ The analyzer discourages catching of some .NET Framework exceptions.
 - `System.ObjectDisposedException`
 - `System.PlatformNotSupportedException`
 - `System.RankException`
+- `System.Runtime.AmbiguousImplementationException`
+- `System.Runtime.CompilerServices.SwitchExpressionException`
 - `System.Runtime.InteropServices.InvalidComObjectException`
 - `System.Runtime.InteropServices.InvalidOleVariantTypeException`
 - `System.Runtime.InteropServices.MarshalDirectiveException`

@@ -1,7 +1,7 @@
 Shows a warning when exceptions are thrown in unexpected locations.
 
 Unexpected Location|Exceptions expected (incl. all derivatives)
----|---
+:-|:-
 property getters|`InvalidOperationException`, `NotSupportedException`
 indexer getters|`ArgumentException`, `InvalidOperationException`, `KeyNotFoundException`, `NotSupportedException`
 event accessors|`ArgumentException`, `InvalidOperationException`, `NotSupportedException`
@@ -18,6 +18,7 @@ implicit cast operators|_none_
 `IEqualityComparer<T>.Equals` method implementations|_none_
 `IEqualityComparer<T>.GetHashCode` method implementations|`ArgumentException`
 `IDisposable.Dispose` method implementations|_none_
+`IAsyncDisposable.DisposeAsync` method implementations|_none_
 `Dispose(false)` code paths|_none_
 
 ## Current Limitations
