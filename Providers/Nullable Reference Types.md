@@ -85,6 +85,8 @@ The ReSharper annotations are not injected when `[MaybeNull]` or `[NotNull]` is 
 * `ref` parameters
 * fields
 
+The injected `[CanBeNull]` ReSharper annotation might not work for the `[MaybeNull]` attribute when ReSharper 2019.3.2 or higher is installed. (s. https://youtrack.jetbrains.com/issue/RSRP-478193#focus=streamItem-27-3948854.0-0)
+
 ### Conditional post-conditions: `[MaybeNullWhen(...)]`, `[NotNullWhen(...)]`, and `[NotNullIfNotNull(...)]`
 
 The ReSharper annotations are not injected.
