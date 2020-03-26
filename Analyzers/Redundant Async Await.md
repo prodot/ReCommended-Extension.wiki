@@ -6,7 +6,7 @@ Highlights the `async`, `await` keywords as well as the corresponding `Configure
 
 - the `await` expression is the _single_ `await` expression in the method
 - the _awaited_ expression is the last expression in the method (local functions declared at the end of the method do not count as _last_)
-- if the type of the _awaited_ expression matches exactly the return type of the method (`Task<T>` is not covariant)
+- if the type of the _awaited_ expression matches exactly the return type of the method (`Task<T>` and `ValueTask<T>` are not covariant)
 
 ## Applies to
 
@@ -20,6 +20,10 @@ Highlights the `async`, `await` keywords as well as the corresponding `Configure
 ## Note
 
 - The quick-fix inserts the `return` statement when non-expression-bodied methods are used.
-- The quick-fix also add the `[NotNull]` annotations (methods only) if annotations are active and the method is non-overriding or implementing interface method.
+- The quick-fix also add the `[NotNull]` annotations (methods only) if all following conditions are true:
+  - annotations are active
+  - the nullable annotation context is not enabled
+  - the method return type is `Task` or `Task<T>`
+  - the method is non-overriding or implementing interface method
 
 :bulb: The analyzer can be deactivated in the ReSharper Options dialog.
