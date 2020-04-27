@@ -2,9 +2,9 @@ Welcome to the ReCommended-Extension wiki!
 
 # C# Analyzers
 
-### Redundant assertions
+### Redundant null-forgiving operators or assertions
 
-- Analyzes the assertion statements and highlights them if the assertion can be removed. [show more...](Redundant-Assertions)
+- Analyzes the null-forgiving operators or assertion statements and highlights them if they can be removed. [show more...](Redundant-Assertions)
 
 ### Annotations
 
@@ -26,6 +26,10 @@ Welcome to the ReCommended-Extension wiki!
 
 - Analyzes whether the `async`/`await` keywords are redundant. [show more...](Redundant-Async-Await)
 - Analyzes whether adding `.ConfigureAwait(false)` is recommended. [show more...](Redundant-Captured-Context)
+
+### `ValueTask`/`ValueTask<T>` usages
+
+- Analyzes whether `ValueTask` or `ValueTask<T>` values consumed more than once. [show more...](Possible-Multiple-Consumption)
 
 ### `async void` methods
 
@@ -80,7 +84,7 @@ Welcome to the ReCommended-Extension wiki!
 
 ### Annotate with
 
-- `[ItemNotNull]`
+- `[NonNegativeValue]`
 - `[Pure]`
 - `[MustUseReturnValue]`
 - `[InstantHandle]`

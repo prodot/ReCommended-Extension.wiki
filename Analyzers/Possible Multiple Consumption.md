@@ -1,0 +1,12 @@
+Warns when `ValueTask` or `ValueTask<T>` values consumed more than once.
+
+## Applies to
+
+- `ValueTask` and `ValueTask<T>` parameters
+- `ValueTask` and `ValueTask<T>` variables
+
+:bulb: The analyzer can be deactivated in the ReSharper Options dialog.
+
+## References
+
+- [Understanding the Whys, Whats, and Whens of ValueTask](https://devblogs.microsoft.com/dotnet/understanding-the-whys-whats-and-whens-of-valuetask/)

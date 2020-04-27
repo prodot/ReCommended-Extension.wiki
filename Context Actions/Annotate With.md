@@ -5,3 +5,5 @@ Annotate with `[Pure]` (no observable state changes)|return type is not `void` o
 Annotated with `[MustUseReturnValue]` (with observable state changes)|return type of the non-async method is not `void`|methods (and replaces the `[Pure]` annotation, if exists)
 Annotate with `[InstantHandle]`|type is `IEnumerable<T>` (but not a descendant), `IAsyncEnumerable<T>` (but not a descendant), or a delegate|parameters
 Annotate with `[LinqTunnel]`|the method has at least one `IEnumerable<T>` (but not a descendant) parameter and the return type is also an `IEnumerable<T>` (but not a descendant) or method has at least one `IAsyncEnumerable<T>` (but not a descendant) parameter and the return type is also an `IAsyncEnumerable<T>` (but not a descendant)|methods
+Annotate with `[NonNegativeValue]`|type is `int`, `long`, `short`, or `sbyte`|methods, parameters, properties, delegates, fields
+Annotate with `[ValueRange(...)]`|type is `int`, `long`, `short`, `sbyte`, `uint`, `ulong`, `ushort`, or `byte`|methods, parameters, properties, delegates, fields

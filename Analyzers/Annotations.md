@@ -56,4 +56,24 @@ Highlights both annotations.
 
 :bulb: The quick-fix is available to remove each annotation.
 
+# [NonNegativeValue]
+
+- Shows a warning if the `[NonNegativeValue]` annotation is applied to a non-intergral numeric type.
+- Highlights the `[NonNegativeValue]` annotation as redundant when it's applied to an unsigned numeric type or to a constant.
+
+:bulb: The quick-fix is available to remove the annotation.
+
+# [ValueRange(...)]
+
+- Shows a warning if the `[ValueRange(...)]` annotation is applied to a non-intergral numeric type.
+- Shows a warning when the `from` value is greater than the `to`  value.
+- Shows a warning when the `[ValueRange(...)]` represents an interval, which is not compatible to the numeric type.
+- Highlights the `[ValueRange(...)]` annotation as redundant when its range fully includes the type's range or it's applied to a constant.
+
+:bulb: The quick-fix is available to remove the annotation.
+
+- Shows a warning when the `from` or `to` value is out of the valid range for the numeric type.
+
+:bulb: The quick-fix is available to fix the invalid boundary.
+
 :bulb: The analyzer can be deactivated in the ReSharper Options dialog.
