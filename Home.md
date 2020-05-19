@@ -30,6 +30,7 @@ Welcome to the ReCommended-Extension wiki!
 ### `ValueTask`/`ValueTask<T>` usages
 
 - Analyzes whether `ValueTask` or `ValueTask<T>` values consumed more than once. [show more...](Possible-Multiple-Consumption)
+- Analyzes whether `.GetAwaiter().GetResult()` is invoked for a `ValueTask` or `ValueTask<T>` [show more...](Intentional-Blocking-On-ValueTask)
 
 ### `async void` methods
 
