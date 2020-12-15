@@ -40,7 +40,7 @@ The `[ItemNotNull]` annotation is not allowed, if:
 
 # Missing Justification for Suppressions
 
-Shows a warning when the `Justification` property is missing (or empty) in the `[SuppressMessage]` attribute.
+Shows a warning when the `Justification` property is missing (or empty) in the `[SuppressMessage]` or in the `[ExcludeFromCodeCoverage]` attribute.
 
 The warning is not displayed for the unit test projects.
 
