@@ -23,11 +23,11 @@ implicit cast operators|_none_
 
 ## Current Limitations
 
-* Only _immediate_ `throw` expressions and statements are checked. Exceptions thrown by called methods are not checked.
+* Only _direct_ `throw` expressions and statements are checked. Exceptions thrown by called methods are not checked.
 * The `Dispose(false)` code path is checked regardless it called by the finalizer.
 
 :bulb: The analyzer can be deactivated in the ReSharper Options dialog.
 
 ## References
 
-- [CA1065: Do not raise exceptions in unexpected locations](https://docs.microsoft.com/en-us/visualstudio/code-quality/ca1065-do-not-raise-exceptions-in-unexpected-locations)
+- [CA1065: Do not raise exceptions in unexpected locations](https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca1065)

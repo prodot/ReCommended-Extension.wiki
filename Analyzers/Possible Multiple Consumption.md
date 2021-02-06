@@ -10,3 +10,4 @@ Warns when `ValueTask` or `ValueTask<T>` values consumed more than once.
 ## References
 
 - [Understanding the Whys, Whats, and Whens of ValueTask](https://devblogs.microsoft.com/dotnet/understanding-the-whys-whats-and-whens-of-valuetask/)
+- [CA2012: Use ValueTasks correctly](https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca2012)

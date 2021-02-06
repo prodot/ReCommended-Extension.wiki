@@ -67,6 +67,7 @@ The analyzer discourages throwing of some .NET Framework exceptions.
 - `System.DataMisalignedException`
 - `System.DllNotFoundException`
 - `System.EntryPointNotFoundException`
+- `System.ExecutionEngineException`
 - `System.FieldAccessException`
 - `System.IndexOutOfRangeException`
 - `System.InsufficientExecutionStackException`
@@ -87,6 +88,7 @@ The analyzer discourages throwing of some .NET Framework exceptions.
 - `System.Runtime.AmbiguousImplementationException`
 - `System.Runtime.CompilerServices.RuntimeWrappedException`
 - `System.Runtime.CompilerServices.SwitchExpressionException`
+- `System.Runtime.InteropServices.COMException`
 - `System.Runtime.InteropServices.ExternalException`
 - `System.Runtime.InteropServices.InvalidComObjectException`
 - `System.Runtime.InteropServices.InvalidOleVariantTypeException`
@@ -153,3 +155,7 @@ The analyzer discourages throwing of some .NET Framework exceptions.
 **Note**: Please feel free to raise an issue if you mean that some exceptions are missing or were incorrectly put in the list.
 
 :bulb: The analyzer can be deactivated in the ReSharper Options dialog.
+
+## References
+
+- [CA2201: Do not raise reserved exception types](https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca2201)
