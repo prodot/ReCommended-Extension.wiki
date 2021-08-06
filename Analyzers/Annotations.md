@@ -1,10 +1,5 @@
-# Nullability Analysis
+# Nullability Analysis (when Nullable Annotation Context is not Enabled)
 
-## When Nullable Annotation Context is Enabled
-
-Renders any usage of `[NotNull]`, `[CanBeNull]`, `[ItemNotNull]`, `[ItemCanBeNull]` as redundant and shows a suggestion to remove it.
-
-## When Nullable Annotation Context is not Enabled
 ### Pessimistic Analysis Mode
 > when entity doesn't have explicit [NotNull] attribute
 

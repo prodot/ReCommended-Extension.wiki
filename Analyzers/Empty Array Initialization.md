@@ -3,10 +3,13 @@ Suggest using `Array.Empty<T>()` method to reuse the immutable instance.
 ## Applies to
 
 - `new T[] { }` expressions
-- `new T[0]` expressions
 - `T[] variable = { }` variable or type field declaration with initialization
 - `T[] Property { get; } = { };` auto property declaration with initialization
 - `T[] Property { get; set; } = { };` auto property declaration with initialization
+
+#### Does not apply to (supported by ReSharper)
+
+- `new T[0]` expressions
 
 :bulb: The quick-fix is available to replace the initialization.
 

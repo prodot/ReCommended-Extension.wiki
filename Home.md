@@ -2,9 +2,9 @@ Welcome to the ReCommended-Extension wiki!
 
 # C# Analyzers
 
-### Redundant null-forgiving operators or assertions
+### Redundant assertions
 
-- Analyzes the null-forgiving operators or assertion statements and highlights them if they can be removed. [show more...](Redundant-Assertions)
+- Analyzes the assertion statements and highlights them if they can be removed. [show more...](Redundant-Assertions)
 
 ### Annotations
 
@@ -92,10 +92,6 @@ Welcome to the ReCommended-Extension wiki!
 - `[LinqTunnel]`
 
 [show more...](Annotate-With)
-
-### Configure the `await` expression
-
-- Suggests adding `.ConfigureAwait(false)`. [show more...](Add-Configure-Await)
 
 ### Remove inline assertion
 
