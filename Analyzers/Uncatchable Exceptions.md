@@ -30,6 +30,7 @@ The analyzer discourages catching of some .NET Framework exceptions.
 - `System.Data.SyntaxErrorException`
 - `System.Data.VersionNotFoundException`
 - `System.Diagnostics.Contracts.ContractException`
+- `System.Diagnostics.UnreachableException`
 - `System.DuplicateWaitObjectException`
 - `System.FieldAccessException`
 - `System.IndexOutOfRangeException`
