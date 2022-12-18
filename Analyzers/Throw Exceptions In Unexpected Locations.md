@@ -21,6 +21,10 @@ implicit cast operators|_none_
 `IAsyncDisposable.DisposeAsync` method implementations|_none_
 `Dispose(false)` code paths|_none_
 
+## Note
+
+No warning is shown when the `UnreachableException` is thrown.
+
 ## Current Limitations
 
 * Only _direct_ `throw` expressions and statements are checked. Exceptions thrown by called methods are not checked.
