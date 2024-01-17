@@ -8,4 +8,4 @@ The analyzer checks what is passed as the `message` argument to the constructors
 
 ## References
 
-- [CA2208: Instantiate argument exceptions correctly](https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca2208)
+- [CA2208: Instantiate argument exceptions correctly](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca2208)

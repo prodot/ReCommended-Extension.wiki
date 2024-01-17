@@ -74,7 +74,7 @@ The analyzer discourages catching of some .NET Framework exceptions.
 - `Microsoft.VisualBasic.CompilerServices.InternalErrorException`
 - `System.Net.Mail.SmtpFailedRecipientsException`
 
-**Note**: Not all .NET APIs are made consistently. For example, the `Process.GetProcessById` method throws the `ArgumentException`, which cannot be avoided in any way. In such a case the warning should just be suppressed.
+**Note**: Not all .NET APIs are made consistently. For example, the `Process.GetProcessById` method throws an `ArgumentException`, which cannot be avoided in any way. In such a case the warning should just be suppressed.
 
 **Note**: Please feel free to raise an issue if you mean that some exceptions are missing or were incorrectly put in the list.
 

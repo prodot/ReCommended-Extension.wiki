@@ -158,4 +158,4 @@ The analyzer discourages throwing of some .NET Framework exceptions.
 
 ## References
 
-- [CA2201: Do not raise reserved exception types](https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca2201)
+- [CA2201: Do not raise reserved exception types](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca2201)

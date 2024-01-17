@@ -4,15 +4,15 @@ If known at some point that `x` is not `null`, highlight the assertion as redund
 - `Contract.Assert(x != null)`
 - `.AssertNotNull(x)`*
 
-:bulb: The context action is always available to remove the null-forgiving operator or the assertion.
+:bulb: A context action is always available to remove the null-forgiving operator or the assertion.
 
 \* The *inline assertion* is determined when all the conditions are met:
 
 - the method name starts with "AssertNotNull"
 - the method is an extension method
 - the method has single parameter
-- the method's parameter type equals to the return value type
-- the method is annotated with `[NotNull]`
-- the method is annotated with `[DebuggerStepThrough]`
+- the method's parameter type equals to the method return type
+- the method is annotated with the `[NotNull]`
+- the method is annotated with the `[DebuggerStepThrough]`
 
 :bulb: The analyzer can be deactivated in the ReSharper Options dialog.

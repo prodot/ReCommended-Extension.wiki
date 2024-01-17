@@ -4,7 +4,7 @@ Welcome to the ReCommended-Extension wiki!
 
 ### Redundant assertions
 
-- Analyzes the assertion statements and highlights them if they can be removed. [show more...](Redundant-Assertions)
+- Analyzes assertion statements and highlights them if they can be removed. [show more...](Redundant-Assertions)
 
 ### Annotations
 
@@ -17,14 +17,13 @@ Welcome to the ReCommended-Extension wiki!
 
 ### Exceptions
 
-- Analyzes the `throw` statements and highlights exceptions that should never be thrown. [show more...](Unthrowable-Exceptions)
-- Analyzes the `catch` clauses and highlights exceptions that should never be caught. [show more...](Uncatchable-Exceptions)
+- Analyzes `throw` statements and highlights exceptions that should never be thrown. [show more...](Unthrowable-Exceptions)
+- Analyzes `catch` clauses and highlights exceptions that should never be caught. [show more...](Uncatchable-Exceptions)
 - Analyzes whether exceptions are thrown in unexpected locations. [show more...](Throw-Exceptions-In-Unexpected-Locations)
-- Analyzes when `Exception` is caught without declaring the exception variable. [show more...](Catch-Clause-Without-Variable)
+- Analyzes when the `Exception` is caught without declaring an exception variable. [show more...](Catch-Clause-Without-Variable)
 
 ### `await` expressions
 
-- Analyzes whether the `async`/`await` keywords are redundant. [show more...](Redundant-Async-Await)
 - Analyzes whether adding `.ConfigureAwait(false)` is recommended. [show more...](Redundant-Captured-Context)
 
 ### `ValueTask`/`ValueTask<T>` usages
@@ -34,15 +33,18 @@ Welcome to the ReCommended-Extension wiki!
 
 ### `async void` methods
 
-- Analyzes the "async void" methods and local functions and highlights when used inappropriately.
-- Analyzes the "async" lambda expressions (and anonymous methods as well) that return `void`.
+- Analyzes "async void" methods and local functions and highlights when used inappropriately.
+- Analyzes "async" lambda expressions (and anonymous methods as well) that return `void`.
 
 [show more...](Avoid-Async-Void)
 
-### Array initializations
+### Collections
 
-- Suggests using `Array.Empty<T>()` to reuse the immutable instance. [show more...](Empty-Array-Initialization)
-- Suggests using `new T[n]` to improve the code readability, where _n_ is the element count. [show more...](Array-With-Default-Values-Initialization)
+- Suggests using collection expressions
+- Suggests using `Array.Empty<T>()` to reuse the immutable instance.
+- Suggests using `new T[n]` to improve code readability, where _n_ is the element count. [show more...](Array-With-Default-Values-Initialization)
+
+[show more...](Collections)
 
 ### Initialization of `ArgumentException` (or descendant) objects
 
@@ -50,8 +52,20 @@ Welcome to the ReCommended-Extension wiki!
 
 ### Locks
 
-- Analyzes the `lock` statements and warns when objects with weak identities are used. [show more...](Locks-On-Objects-With-Weak-Identities)
-- Analyzes whether `yield return` statement is used inside the `lock` block. [show more...](Yield-Return-Inside-Lock)
+- Analyzes `lock` statements and warns when objects with weak identities are used. [show more...](Locks-On-Objects-With-Weak-Identities)
+- Analyzes whether `yield return` statement is used inside `lock` blocks. [show more...](Yield-Return-Inside-Lock)
+
+### `IEquatable<T>`
+
+- Suggests declaring an implemention of `IEqualityOperators<T, T, bool>` when `IEquatable<T>` is implemented for the type.
+- Warns when a struct overrides `Equals` without implementing the `IEquatable<T>`.
+- Warns when a type implements the `IEquatable<T>` interface without overring `Equals`.
+
+[show more...](IEquatable)
+
+### `IComparable<T>`
+
+- Suggests declaring an implemention of `IComparisonOperators<T, T, bool>` when `IComparable<T>` is implemented for the type. [show more...](IComparable)
 
 ### Redundant `Invoke` usages
 
@@ -59,15 +73,15 @@ Welcome to the ReCommended-Extension wiki!
 
 ### Conditional methods and attributes
 
-- Dims the method invocations if the method has the `[Conditional]` annotation, e.g. `Debug.Assert(...)`.
-- Dims the attribute usage if the attribute class has the `[Conditional]` annotation, e.g. `[SuppressMessage]`.
+- Dims method invocations if the method has the `[Conditional]` annotation, e.g. `Debug.Assert(...)`.
+- Dims attribute usages if the attribute class has the `[Conditional]` annotation, e.g. `[SuppressMessage]`.
 
 [show more...](Conditional-Invocations)
 
 ### Constructors
 
 - Suggests using more appropriate visibility for `internal` constructors in abstract classes. [show more...](Internal-Constructors-in-Abstract-Classes)
-- Analyzes the invocation of methods annotated with `[NotifyPropertyChangedInvocator]` from the class constructor. [show more...](Redundant-Invocation-Of-Property-Change-Notifiers-From-Constructor)
+- Analyzes invocations of methods annotated with the `[NotifyPropertyChangedInvocator]` from class constructors. [show more...](Redundant-Invocation-Of-Property-Change-Notifiers-From-Constructor)
 
 ### Regions
 
@@ -75,9 +89,15 @@ Welcome to the ReCommended-Extension wiki!
 
 # C# Context Actions
 
+### Declare implementation of
+- `IEqualityOperators<T, T, bool>`
+- `IComparisonOperators<T, T, bool>`
+
+[show more...](Declare-Implementation)
+
 ### Set language injection
 
-- Puts the C# comment to indicate that the next string literal contains a piece of code written in one of the programming languages supported by ReSharper (e.g. JSON, XML, CSS, HTML, regular expression, etc.) [show more...](Set-Language-Injection)
+- Puts a C# comment to indicate that the next string literal contains a piece of code written in one of the programming languages supported by ReSharper (e.g. JSON, XML, CSS, HTML, regular expression, etc.) [show more...](Set-Language-Injection)
 
 ### Add code contract
 

@@ -14,6 +14,6 @@ Highlights the `await` keyword, if all following conditions are true:
 - anonymous methods
 - local functions
 
-:bulb: The context action is always available to add the `ConfigureAwait(false)` expression.
+:bulb: A context action is always available to add the `ConfigureAwait(false)` expression.
 
 :bulb: The analyzer can be deactivated in the ReSharper Options dialog.

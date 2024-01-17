@@ -1,6 +1,6 @@
 # Suggests adding code contracts for commonly used scenarios
 
-_Note:_ adding code contracts is not suggested anymore when nullable reference types (C# 8.0) are enabled.
+_Note:_ adding code contracts is not suggested anymore when nullable reference types (C# 8.0 or higher) are enabled.
 
 ## Commonly used contracts
 Context action|When suggested

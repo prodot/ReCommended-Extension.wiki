@@ -1,3 +1,36 @@
+﻿# Purity and Disposability Analysis
+
+The analyzer enforces the following rules:
+
+## for types and constructors
+
+* Disposable* classes and (class) records should be annotated with `[MustDisposeResource]` or `[MustDisposeResource(false)]` (to indicate explicitly that objects should not be disposed).
+* The `[MustDisposeResource]` annotation is inherited by derived types.
+* Constructors inherit the `[MustDisposeResource]` annotation from their types.
+* The `[MustDisposeResource(false)]` annotation is not inherited by derived types, which should be applied again.
+* Constructors do not inherit the `[MustDisposeResource(false)]` annotation, which should be applied explicitly.
+* Disposable structs and (struct) records should have a constructor annotated with `[MustDisposeResource]` or `[MustDisposeResource(false)]`.
+* Disposable ref structs** should also have a constructor annotated with `[MustDisposeResource]` or `[MustDisposeResource(false)]`.
+
+\* _Disposable types_ means that the type implements the `IDisposable` or the `IAsyncDisposable` interface.
+** _Disposable ref structs_ means that the ref struct has a non-private `void Dispose()`, or a `ValueTask DisposeAsync()`, or any other non-static method annotated with `[HandlesResourceDisposal]`
+
+## for methods, local functions, and parameters
+
+* Pure methods and local functions should be annotated with `[Pure]`.
+* Methods and local functions, which return values must be consumed, should be annotated with `[MustUseReturnValue]`.
+* Methods and local functions with disposable return types* should be annotated with `[MustDisposeResource]` or `[MustDisposeResource(false)]`.
+* Non-input parameters of disposable types should be annotated with `[MustUseReturnValue]` or `[MustUseReturnValue(false)]`.
+* The `[MustDisposeResource]` and the `[HandlesResourceDisposal]` annotation is inherited by overridden methods.
+* The `[MustDisposeResource(false)]` annotation is not inherited by overridden methods, which should be applied again.
+
+\* _Disposable types_ means that the type implements the `IDisposable` or the `IAsyncDisposable` interface, or the type is a disposable ref struct. The `Task` and `Task<T>` types are not considered disposable, however, the `Task<T>` and `ValueTask<T>` types are considered disposable when `T` is disposable.
+
+⚠️ **Note**: Currently, the ReSharper doesn't support task-like disposable types, so the analyzer suggests to apply the `[MustUseReturnValue]` annotation.
+
+💡 A quick-fix is available to remove the invalid, redundant, and conflicting annotations.
+💡 A context action is available to apply the missing annotations.
+
 # Nullability Analysis (when Nullable Annotation Context is not Enabled)
 
 ### Pessimistic Analysis Mode
@@ -22,7 +55,7 @@ Other members (not inherited*, reference-type declaration) and reference-type pa
 
 \* overriding or implementing interface member
 
-:bulb: The quick-fix is available to remove the annotation.
+:bulb: A quick-fix is available to remove the annotation.
 
 ### Element (Value) Nullability Analysis
 
@@ -31,7 +64,7 @@ The `[ItemNotNull]` annotation is not allowed, if:
 - the type is not an `IEnumerable<T>` (or any type, which implements it), a `Task<T>`, a `ValueTask<T>`, or a `Lazy<T>`
 - the element type `T` is not a reference type
 
-:bulb: The quick-fix is available to remove the annotation.
+:bulb: A quick-fix is available to remove the annotation.
 
 # Missing Justification for Suppressions
 
@@ -45,18 +78,12 @@ The warning is not displayed for the unit test projects.
 
 Shows a warning when the ReSharper inspection is suppressed within a member body (as a code comment). A method- or type-level suppression should be used instead. This also enforces to write a justification.
 
-# Simultaneously Used [Pure] and [MustUseReturnValue]
-
-Highlights both annotations.
-
-:bulb: The quick-fix is available to remove each annotation.
-
 # [NonNegativeValue]
 
 - Shows a warning if the `[NonNegativeValue]` annotation is applied to a non-intergral numeric type.
 - Highlights the `[NonNegativeValue]` annotation as redundant when it's applied to an unsigned numeric type or to a constant.
 
-:bulb: The quick-fix is available to remove the annotation.
+:bulb: A quick-fix is available to remove the annotation.
 
 # [ValueRange(...)]
 
@@ -65,10 +92,20 @@ Highlights both annotations.
 - Shows a warning when the `[ValueRange(...)]` represents an interval, which is not compatible to the numeric type.
 - Highlights the `[ValueRange(...)]` annotation as redundant when its range fully includes the type's range or it's applied to a constant.
 
-:bulb: The quick-fix is available to remove the annotation.
+:bulb: A quick-fix is available to remove the annotation.
 
 - Shows a warning when the `from` or `to` value is out of the valid range for the numeric type.
 
-:bulb: The quick-fix is available to fix the invalid boundary.
+:bulb: A quick-fix is available to fix the invalid boundary.
+ 
+# [AttributeUsage(...)]
+
+- Shows a warning if the `[AttributeUsage(...)]` annotation is missing.
+
+:bulb: A context action is available to add the annotation.
 
 :bulb: The analyzer can be deactivated in the ReSharper Options dialog.
+
+## References
+
+- [CA1018: Mark attributes with AttributeUsageAttribute](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca1018)

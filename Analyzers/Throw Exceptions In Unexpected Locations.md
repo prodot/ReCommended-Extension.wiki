@@ -34,4 +34,4 @@ No warning is shown when the `UnreachableException` is thrown.
 
 ## References
 
-- [CA1065: Do not raise exceptions in unexpected locations](https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca1065)
+- [CA1065: Do not raise exceptions in unexpected locations](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca1065)

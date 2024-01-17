@@ -4,7 +4,7 @@ Warns that invoking `.GetAwaiter().GetResult()` for `ValueTask` or `ValueTask<T>
 
 - `.GetAwaiter().GetResult()` invoked for `ValueTask` and `ValueTask<T>` expressions.
 
-:bulb: The quick fix is available to insert the `.AsTask()`, actually replacing `.GetAwaiter().GetResult()` with `.AsTask().GetAwaiter().GetResult()`
+:bulb: A quick fix is available to insert the `.AsTask()`, effectively replacing `.GetAwaiter().GetResult()` with `.AsTask().GetAwaiter().GetResult()`
 
 :bulb: The analyzer can be deactivated in the ReSharper Options dialog.
 

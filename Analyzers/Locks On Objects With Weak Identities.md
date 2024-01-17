@@ -15,4 +15,4 @@ The following object types should never be used as `lock` monitors:
 
 ## References
 
-- [CA2002: Do not lock on objects with weak identity](https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca2002)
+- [CA2002: Do not lock on objects with weak identity](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca2002)
