@@ -113,6 +113,16 @@ Welcome to the ReCommended-Extension wiki!
 
 [show more...](Annotate-With)
 
+### XML Doc Comments
+
+- Embrace with `<c>`...`</c>`
+- Embed into `<see cref="..."/>`
+- Embed into `<typeparamref name="..."/>`
+- Embed into `<paramref name="..."/>`
+- Reflow XML doc comments
+
+[show more...](XML-Doc-Comments)
+
 ### Remove inline assertion
 
 - Suggests to remove the `AssertNotNull` expression. [show more...](Remove-Inline-Assertion)
