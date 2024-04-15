@@ -75,4 +75,3 @@ Reformats the XML doc comments according to the following rules:
 * Currently, only `///`-style doc comments are supported
 * The context action is only available for XML doc comments with valid tags. Tags are valid if they are well-known and have all required attributes (attribute values are not checked).
 * The context action might remove empty lines in the `<code>`...`</code>` sections
-* The context action might be unavailable for types with a primary constructor with at least one parameter. This is an known issue of the ReSharper SDK.

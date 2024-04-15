@@ -26,8 +26,6 @@ The analyzer enforces the following rules:
 
 \* _Disposable types_ means that the type implements the `IDisposable` or the `IAsyncDisposable` interface, or the type is a disposable ref struct. The `Task` and `Task<T>` types are not considered disposable, however, the `Task<T>` and `ValueTask<T>` types are considered disposable when `T` is disposable.
 
-⚠️ **Note**: Currently, the ReSharper doesn't support task-like disposable types, so the analyzer suggests to apply the `[MustUseReturnValue]` annotation.
-
 💡 A quick-fix is available to remove the invalid, redundant, and conflicting annotations.
 💡 A context action is available to apply the missing annotations.
 
