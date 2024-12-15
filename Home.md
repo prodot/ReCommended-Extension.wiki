@@ -40,11 +40,40 @@ Welcome to the ReCommended-Extension wiki!
 
 ### Collections
 
-- Suggests using collection expressions
+- Suggests using collection expressions.
 - Suggests using `Array.Empty<T>()` to reuse the immutable instance.
 - Suggests using `new T[n]` to improve code readability, where _n_ is the element count. [show more...](Array-With-Default-Values-Initialization)
 
 [show more...](Collections)
+
+### LINQ
+
+- Suggests using indexers or list patterns.
+- Suggests using properties.
+- Warns when accesing items by index for distinct collections.
+
+[show more...](LINQ)
+
+### Strings
+
+- Suggests passing a single character.
+- Suggests replacing expressions with known results.
+- Suggests using other methods.
+- Suggests using indexers or list patterns.
+- Suggests using properties.
+- Suggests removing redundant arguments.
+- Suggests removing redundant method invocations.
+
+[show more...](Strings)
+
+### String Builders
+
+- Suggests passing a single character.
+- Suggests using other methods.
+- Suggests removing redundant arguments.
+- Suggests removing redundant method invocations.
+
+[show more...](StringBuilder)
 
 ### Initialization of `ArgumentException` (or descendant) objects
 
@@ -57,7 +86,7 @@ Welcome to the ReCommended-Extension wiki!
 
 ### `IEquatable<T>`
 
-- Suggests declaring an implemention of `IEqualityOperators<T, T, bool>` when `IEquatable<T>` is implemented for the type.
+- Suggests declaring an implementation of `IEqualityOperators<T, T, bool>` when `IEquatable<T>` is implemented for the type.
 - Warns when a struct overrides `Equals` without implementing the `IEquatable<T>`.
 - Warns when a type implements the `IEquatable<T>` interface without overring `Equals`.
 
@@ -65,11 +94,15 @@ Welcome to the ReCommended-Extension wiki!
 
 ### `IComparable<T>`
 
-- Suggests declaring an implemention of `IComparisonOperators<T, T, bool>` when `IComparable<T>` is implemented for the type. [show more...](IComparable)
+- Suggests declaring an implementation of `IComparisonOperators<T, T, bool>` when `IComparable<T>` is implemented for the type. [show more...](IComparable)
 
 ### Redundant `Invoke` usages
 
 - Analyzes whether `Invoke` can be omitted for delegate types. [show mode...](Delegate-Invoke)
+
+### Redundant base type declarations
+
+- Analyzes whether declaring the base type can be omitted. [show more...](Redundant-Base-Type-Declaration)
 
 ### Conditional methods and attributes
 
@@ -122,6 +155,17 @@ Welcome to the ReCommended-Extension wiki!
 - Reflow XML doc comments
 
 [show more...](XML-Doc-Comments)
+
+### Replace async method return type
+
+- `Task` to `ValueTask` (and vice versa)
+- `Task<T>` to `ValueTask<T>` (and vice versa)
+
+[show more...](Toggle-Return-Type-Of-Async-Methods)
+
+### String context actions
+
+- Replace `string.IsNullOrEmpty` patterns [show more...](Replace-IsNullOrEmpty)
 
 ### Remove inline assertion
 

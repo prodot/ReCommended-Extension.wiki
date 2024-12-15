@@ -1,6 +1,7 @@
 Context action|When suggested|Applies to
 :-|:-|:-
 Annotate with `[AttributeUsage(...)]`|class derives `Attribute`|types
+Annotate with `[DefaultEqualityUsage]`||type parameters, parameters, return values
 Annotate with `[HandlesResourceDisposal]`|non-static non-private method of disposable types, input parameter of disposable types, property or field of disposable types|methods, parameters, properties, fields
 Annotate with `[IgnoreSpellingAndGrammarErrors]`|parameter is an input parameter|parameters
 Annotate with `[ItemNotNull]`|nullable annotation context (C# 8.0 or higher) is not enabled and type is `IEnumerable<T>` (or descendant), or type is `Task<T>` (or any other generic task-like type), or `Lazy<T>` and `T` is a reference type|methods, parameters, properties, delegates, fields

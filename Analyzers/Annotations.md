@@ -29,7 +29,15 @@ The analyzer enforces the following rules:
 💡 A quick-fix is available to remove the invalid, redundant, and conflicting annotations.
 💡 A context action is available to apply the missing annotations.
 
-# Nullability Analysis (when Nullable Annotation Context is not Enabled)
+# Nullability Analysis
+
+## When Nullable Annotation Context is Enabled
+
+Detects redundant nullable mark applied to return types of iterator or async methods or local functions.
+
+💡 A quick-fix is available to remove the nullable mark.
+
+## When Nullable Annotation Context is not Enabled
 
 ### Pessimistic Analysis Mode
 > when entity doesn't have explicit [NotNull] attribute
