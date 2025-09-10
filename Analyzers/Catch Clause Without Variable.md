@@ -1,4 +1,4 @@
-Catching the `Exception` without declaring an exception variable
+﻿Catching the `Exception` without declaring an exception variable
 
 ``` csharp
 try
@@ -24,6 +24,8 @@ catch
 }
 ```
 
-:bulb: A quick fix is available to remove the exception type declaration.
+> [!TIP]
+> A quick fix is available to remove the exception type declaration.
 
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog.
+> [!NOTE]
+> The analyzer can be configured or deactivated in the ReSharper Options or Rider Settings dialog.

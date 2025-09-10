@@ -1,4 +1,4 @@
-Welcome to the ReCommended-Extension wiki!
+﻿Welcome to the ReCommended-Extension wiki!
 
 # C# Analyzers
 
@@ -46,34 +46,24 @@ Welcome to the ReCommended-Extension wiki!
 
 [show more...](Collections)
 
-### LINQ
+### Base Types and LINQ
 
-- Suggests using indexers or list patterns.
-- Suggests using properties.
-- Warns when accesing items by index for distinct collections.
-
-[show more...](LINQ)
-
-### Strings
-
-- Suggests passing a single character.
 - Suggests replacing expressions with known results.
 - Suggests using other methods.
-- Suggests using indexers or list patterns.
-- Suggests using properties.
+- Suggests using indexers or patterns.
+- Suggests using properties or operators.
 - Suggests removing redundant arguments.
 - Suggests removing redundant method invocations.
 
-[show more...](Strings)
+[show more...](Base-Types)
 
-### String Builders
+### String Formatters
 
-- Suggests passing a single character.
-- Suggests using other methods.
-- Suggests removing redundant arguments.
-- Suggests removing redundant method invocations.
+- Suggests removing redundant format specifiers.
+- Suggests removing redundant format precision specifiers.
+- Warns about unsupported format specifiers.
 
-[show more...](StringBuilder)
+[show more...](Formatters)
 
 ### Initialization of `ArgumentException` (or descendant) objects
 
@@ -98,7 +88,7 @@ Welcome to the ReCommended-Extension wiki!
 
 ### Redundant `Invoke` usages
 
-- Analyzes whether `Invoke` can be omitted for delegate types. [show mode...](Delegate-Invoke)
+- Analyzes whether `Invoke` can be omitted for delegate types. [show more...](Delegate-Invoke)
 
 ### Redundant base type declarations
 
@@ -162,6 +152,10 @@ Welcome to the ReCommended-Extension wiki!
 - `Task<T>` to `ValueTask<T>` (and vice versa)
 
 [show more...](Toggle-Return-Type-Of-Async-Methods)
+
+### Convert to no-op LINQ query
+
+- Converts `IEnumerable<T>` expressions to no-op LINQ queries. [show more...](Convert-To-No-Op-LINQ-Query)
 
 ### String context actions
 

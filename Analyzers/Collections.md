@@ -1,4 +1,4 @@
-# Array Initializers
+﻿# Array Initializers
 
 Suggest using `new T[n]` to improve code readability, where _n_ is the element count.
 
@@ -12,11 +12,14 @@ Suggest using `new T[n]` to improve code readability, where _n_ is the element c
 * `T[] Property { get; set; } = { d };` auto property declaration with an initialization where _d_ is the default value for the `T` (or the default expression)
 * `[d, default, default(T)]` where _d_ is the default value for the `T` and the expression is target-typed to a following type: `T[]`, `IEnumerable<T>`, `IReadOnlyCollection<T>`, or `IReadOnlyList<T>`
 
-:bulb: A quick-fix is available to replace the initialization.
+> [!TIP]
+> A quick-fix is available to replace the initialization.
 
-## Current Limitations
-- Only single-dimension arrays are supported
-- Jagged arrays are not supported
+> [!IMPORTANT]
+> **Known Limitations**
+>
+> - Only single-dimension arrays are supported
+> - Jagged arrays are not supported
 
 # Empty Array Initializers
 
@@ -29,10 +32,9 @@ Suggest using the `Array.Empty<T>()` method or the empty collection expression (
 - `T[] Property { get; } = { };` auto property declaration with an initialization
 - `T[] Property { get; set; } = { };` auto property declaration with an initialization
 
-## Notes
-
-- The suggestion is made only if the used framework has the [`Array.Empty<T>()`](https://learn.microsoft.com/en-us/dotnet/api/system.array.empty) method.
-- Collection expressions require C# 12 or newer.
+> [!NOTE]
+> - The suggestion is made only if the used framework has the [`Array.Empty<T>()`](https://learn.microsoft.com/en-us/dotnet/api/system.array.empty) method.
+> - Collection expressions require C# 12 or newer.
 
 # Array Initializers
 
@@ -81,7 +83,8 @@ Suggest using collection expressions if the target type is one of the following 
 * `ICollection<T>` (with a note that `List<T>` will be used)
 * `IList<T>` (with a note that `List<T>` will be used)
 
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog.
+> [!NOTE]
+> The analyzer can be configured or deactivated in the ReSharper Options or Rider Settings dialog.
 
 ## References
 

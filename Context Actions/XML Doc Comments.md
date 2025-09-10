@@ -4,36 +4,40 @@
 
 Embraces the selected text with the `<c>` and `</c>` tags. If no text is selected, the word under the caret is used.
 
-#### ⚠️ Known Limitation
-
-* No checks if the result becomes a valid XML.
+> [!IMPORTANT]
+> **Known Limitations**
+> 
+> No checks if the result becomes a valid XML.
 
 ## Embed into `<see cref="..."/>`
 
 Embeds the selected text into the `href` attribute of the `<see>` tag. If no text is selected, the word under the caret is used.
 
-#### ⚠️ Known Limitations
-
-* No checks if the result becomes a valid XML.
-* No checks if the embedded text is a valid identifier, thus, corresponding `using` statement is not added automatically (use ReSharper suggestions).
+> [!IMPORTANT]
+> **Known Limitations**
+> 
+> * No checks if the result becomes a valid XML.
+> * No checks if the embedded text is a valid identifier, thus, corresponding `using` statement is not added automatically (use ReSharper suggestions).
 
 ## Embed into `<paramref name="..."/>`
 
 Embeds the selected text into the `name` attribute of the `<paramref>` tag. If no text is selected, the word under the caret is used.
 
-#### ⚠️ Known Limitations
-
-* No checks if the result becomes a valid XML.
-* No checks if the embedded text is a valid parameter.
+> [!IMPORTANT]
+> **Known Limitations**
+> 
+> * No checks if the result becomes a valid XML.
+> * No checks if the embedded text is a valid parameter.
 
 ## Embed into `<typeparamref name="..."/>`
 
 Embeds the selected text into the `name` attribute of the `<typeparamref>` tag. If no text is selected, the word under the caret is used.
 
-#### ⚠️ Known Limitations
-
-* No checks if the result becomes a valid XML.
-* No checks if the embedded text is a valid type parameter.
+> [!IMPORTANT]
+> **Known Limitations**
+> 
+> * No checks if the result becomes a valid XML.
+> * No checks if the embedded text is a valid type parameter.
 
 ## Reflow XML Doc Comments
 
@@ -70,8 +74,9 @@ Reformats the XML doc comments according to the following rules:
   * tag content...
   * around tags...
 
-#### ⚠️ Known Limitations
-
-* Currently, only `///`-style doc comments are supported
-* The context action is only available for XML doc comments with valid tags. Tags are valid if they are well-known and have all required attributes (attribute values are not checked).
-* The context action might remove empty lines in the `<code>`...`</code>` sections
+> [!IMPORTANT]
+> **Known Limitations**
+> 
+> * Currently, only `///`-style doc comments are supported
+> * The context action is only available for XML doc comments with valid tags. Tags are valid if they are well-known and have all required attributes (attribute values are not checked).
+> * The context action might remove empty lines in the `<code>`...`</code>` sections

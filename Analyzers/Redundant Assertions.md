@@ -1,10 +1,11 @@
-If known at some point that `x` is not `null`, highlight the assertion as redundant:
+﻿If known at some point that `x` is not `null`, highlight the assertion as redundant:
 
 - `Debug.Assert(x != null)`
 - `Contract.Assert(x != null)`
 - `.AssertNotNull(x)`*
 
-:bulb: A context action is always available to remove the null-forgiving operator or the assertion.
+> [!TIP]
+> A context action is always available to remove the null-forgiving operator or the assertion.
 
 \* The *inline assertion* is determined when all the conditions are met:
 
@@ -15,4 +16,5 @@ If known at some point that `x` is not `null`, highlight the assertion as redund
 - the method is annotated with the `[NotNull]`
 - the method is annotated with the `[DebuggerStepThrough]`
 
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog.
+> [!NOTE]
+> The analyzer can be configured or deactivated in the ReSharper Options or Rider Settings dialog.

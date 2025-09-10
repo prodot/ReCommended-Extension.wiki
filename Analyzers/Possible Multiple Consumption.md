@@ -1,11 +1,12 @@
-Warns when `ValueTask` or `ValueTask<T>` values consumed more than once.
+﻿Warns when `ValueTask` or `ValueTask<T>` values consumed more than once.
 
 ## Applies to
 
 - `ValueTask` and `ValueTask<T>` parameters
 - `ValueTask` and `ValueTask<T>` variables
 
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog.
+> [!NOTE]
+> The analyzer can be configured or deactivated in the ReSharper Options or Rider Settings dialog.
 
 ## References
 

@@ -1,7 +1,4 @@
-Show a suggestion when the base type declaration can be omitted.
-
-## Quick Fix
-- Remove redundant `object`
+﻿Show a suggestion when the base type declaration can be omitted.
 
 ## Example
 
@@ -16,4 +13,8 @@ class A // after applying the quick fix
 } 
 ```
 
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog.
+> [!TIP]
+> A quick fix is available to remove the redundant base type declaration.
+
+> [!NOTE]
+> The analyzer can be configured or deactivated in the ReSharper Options or Rider Settings dialog.

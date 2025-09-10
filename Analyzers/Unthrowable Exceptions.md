@@ -1,4 +1,4 @@
-# Exceptions that should never be thrown
+﻿# Exceptions that should never be thrown
 
 The analyzer discourages throwing of some .NET Framework exceptions.
 
@@ -152,9 +152,11 @@ The analyzer discourages throwing of some .NET Framework exceptions.
 ## The exception uses non-generic collections.
 - `System.ComponentModel.Design.ExceptionCollection`
 
-**Note**: Please feel free to raise an issue if you mean that some exceptions are missing or were incorrectly put in the list.
+> [!NOTE]
+> Please feel free to raise an issue if you mean that some exceptions are missing or were incorrectly put in the list.
 
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog.
+> [!NOTE]
+> The analyzer can be configured or deactivated in the ReSharper Options or Rider Settings dialog.
 
 ## References
 

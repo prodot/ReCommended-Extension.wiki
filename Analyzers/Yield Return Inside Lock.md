@@ -1,5 +1,7 @@
-Shows a warning when `yield return` statements are found inside `lock` blocks.
+﻿Shows a warning when `yield return` statements are found inside `lock` blocks.
 
-**Note**: The analyzer doesn't warn if the `lock` is taken on a `Lock` object.
+> [!NOTE]
+> The analyzer doesn't warn if the `lock` is taken on a `Lock` object.
 
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog.
+> [!NOTE]
+> The analyzer can be configured or deactivated in the ReSharper Options or Rider Settings dialog.

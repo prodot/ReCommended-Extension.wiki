@@ -1,4 +1,4 @@
-Analyzes whether adding `.ConfigureAwait(false)` is recommended.
+﻿Analyzes whether adding `.ConfigureAwait(false)` is recommended.
 
 ## Analyzer
 
@@ -14,6 +14,8 @@ Highlights the `await` keyword, if all following conditions are true:
 - anonymous methods
 - local functions
 
-:bulb: A context action is always available to add the `ConfigureAwait(false)` expression.
+> [!TIP]
+> A context action is always available to add the `ConfigureAwait(false)` expression.
 
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog.
+> [!NOTE]
+> The analyzer can be configured or deactivated in the ReSharper Options or Rider Settings dialog.

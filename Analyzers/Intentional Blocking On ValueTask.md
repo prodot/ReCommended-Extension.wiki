@@ -1,12 +1,14 @@
-Warns that invoking `.GetAwaiter().GetResult()` for `ValueTask` or `ValueTask<T>` values might not block as intended.
+﻿Warns that invoking `.GetAwaiter().GetResult()` for `ValueTask` or `ValueTask<T>` values might not block as intended.
 
 ## Applies to
 
 - `.GetAwaiter().GetResult()` invoked for `ValueTask` and `ValueTask<T>` expressions.
 
-:bulb: A quick fix is available to insert the `.AsTask()`, effectively replacing `.GetAwaiter().GetResult()` with `.AsTask().GetAwaiter().GetResult()`
+> [!TIP]
+> A quick fix is available to insert the `.AsTask()`, effectively replacing `.GetAwaiter().GetResult()` with `.AsTask().GetAwaiter().GetResult()`
 
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog.
+> [!NOTE]
+> The analyzer can be configured or deactivated in the ReSharper Options or Rider Settings dialog.
 
 ## References
 

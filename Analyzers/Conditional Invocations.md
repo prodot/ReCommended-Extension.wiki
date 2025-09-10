@@ -1,4 +1,4 @@
-# Highlight invocations of conditional methods and attributes
+﻿# Highlight invocations of conditional methods and attributes
 
 The purpose is to give a visual impression that the code is **not called under any condition**.
 
@@ -9,13 +9,14 @@ What should be highlighted:
 - Method invocations if the method has the `[Conditional]` annotation. e.g. `Debug.Assert(...)`.
 - Attribute usages if the attribute class has the `[Conditional]` annotation, e.g. `[SuppressMessage]`.
 
-## Note
-Conditional methods become **always** highlighted, e.g.
+> [!NOTE]
+> Conditional methods become **always** highlighted, e.g.
+>
+> - if the current configuration is RELEASE:
+>   - the `Debug.Assert` statements are highlighted by ReSharper with the message "Method invocation is skipped. Compiler will not generate method invocation because the method is conditional...".
+>
+> - if the current configuration is DEBUG:
+>   - the `Debug.Assert` statements are highlighted by this extension with the message "Method invocation will be skipped if the 'DEBUG' condition is not defined."
 
-- if the current configuration is RELEASE:
- - the `Debug.Assert` statements are highlighted by ReSharper with the message "Method invocation is skipped. Compiler will not generate method invocation because the method is conditional...".
-
-- if the current configuration is DEBUG:
- - the `Debug.Assert` statements are highlighted by this extension with the message "Method invocation will be skipped if the 'DEBUG' condition is not defined."
-
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog.
+> [!NOTE]
+> The analyzer can be configured or deactivated in the ReSharper Options or Rider Settings dialog.

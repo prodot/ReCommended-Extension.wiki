@@ -1,7 +1,4 @@
-Show a suggestion when the `Invoke` method is used on delegate types.
-
-## Quick Fix
-- Remove the `Invoke`
+﻿Show a suggestion when the `Invoke` method is used on delegate types.
 
 ## Example
 
@@ -21,4 +18,8 @@ Action action = null
 action?.Invoke(); // "Invoke" is not redundant
 ```
 
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog.
+> [!TIP]
+> A quick fix is available to remove the `Invoke` method call.
+
+> [!NOTE]
+> The analyzer can be configured or deactivated in the ReSharper Options or Rider Settings dialog.

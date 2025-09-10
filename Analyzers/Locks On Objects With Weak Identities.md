@@ -1,4 +1,4 @@
-The following object types should never be used as `lock` monitors:
+﻿The following object types should never be used as `lock` monitors:
 
 - `string`
 - arrays of value types
@@ -11,7 +11,8 @@ The following object types should never be used as `lock` monitors:
 - `Thread`
 - `this`
 
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog.
+> [!NOTE]
+> The analyzer can be configured or deactivated in the ReSharper Options or Rider Settings dialog.
 
 ## References
 

@@ -1,4 +1,4 @@
-Shows a warning when exceptions are thrown in unexpected locations.
+﻿Shows a warning when exceptions are thrown in unexpected locations.
 
 | Unexpected Location                                       | Allowed exceptions (incl. all derivatives)                                                        |
 |-----------------------------------------------------------|---------------------------------------------------------------------------------------------------|
@@ -23,16 +23,17 @@ Shows a warning when exceptions are thrown in unexpected locations.
 | finally blocks                                            | _none_                                                                                            |
 | exception filter expressions                              | _none_                                                                                            |
 
-## Note
+> [!NOTE]
+> No warning is shown when the `UnreachableException` is thrown.
 
-No warning is shown when the `UnreachableException` is thrown.
+> [!IMPORTANT]
+> **Known Limitations**
+>
+> * Only _direct_ `throw` expressions and statements are evaluated. Exceptions thrown by called methods are not evaluated.
+> * The `Dispose(false)` code path is checked regardless of whether it's called by the finalizer.
 
-## Current Limitations
-
-* Only _direct_ `throw` expressions and statements are evaluated. Exceptions thrown by called methods are not evaluated.
-* The `Dispose(false)` code path is checked regardless of whether it's called by the finalizer.
-
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog.
+> [!NOTE]
+> The analyzer can be configured or deactivated in the ReSharper Options or Rider Settings dialog.
 
 ## References
 

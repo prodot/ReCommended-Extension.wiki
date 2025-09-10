@@ -1,10 +1,11 @@
-The analyzer checks what is passed as the `message` argument to the constructors of the following types:
+﻿The analyzer checks what is passed as the `message` argument to the constructors of the following types:
 
 - `ArgumentException`
 - `ArgumentNullException`
 - `ArgumentOutOfRangeException`
 
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog.
+> [!NOTE]
+> The analyzer can be configured or deactivated in the ReSharper Options or Rider Settings dialog.
 
 ## References
 

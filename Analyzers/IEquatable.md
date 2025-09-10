@@ -1,4 +1,4 @@
-# Suggests to declare an implementation of the `IEqualityOperators<T, T, bool>` interface
+﻿# Suggests to declare an implementation of the `IEqualityOperators<T, T, bool>` interface
 
 ## Applies to
 
@@ -6,13 +6,11 @@
 * Non-nested structs that already implements the `IEquatable<T>` interface.
 * Non-nested records.
 
-:bulb: A [context action](Declare-Implementation) is always available to declare an implementation of the `IEqualityOperators<T, T, bool>` interface.
+> [!TIP]
+> A [context action](Declare-Implementation) is always available to declare an implementation of the `IEqualityOperators<T, T, bool>` interface.
 
-## Note
-
-The analyzer is only active when C# 11 or higher is used with the framework, which has the [`IEqualityOperators<TSelf,TOther,TResult>`](https://learn.microsoft.com/en-us/dotnet/api/system.numerics.iequalityoperators-3) interface.
-
-:bulb: The analyzer can be deactivated in the ReSharper Options dialog.
+> [!NOTE]
+> The analyzer is only active when C# 11 or higher is used with the framework, which has the [`IEqualityOperators<TSelf,TOther,TResult>`](https://learn.microsoft.com/en-us/dotnet/api/system.numerics.iequalityoperators-3) interface.
 
 # Warns when a struct overrides `Equals` without implementing the `IEquatable<T>` interface
 
@@ -30,6 +28,9 @@ The analyzer is only active when C# 11 or higher is used with the framework, whi
 
 * Classes
 * Structs
+
+> [!NOTE]
+> The analyzers can be configured or deactivated in the ReSharper Options or Rider Settings dialog.
 
 ## References
 
