@@ -2,10 +2,10 @@
 
 The analyzer discourages catching of some .NET Framework exceptions.
 
-## The exception cannot be caught.
+## The exception cannot be caught
 - `System.Security.HostProtectionException`
 
-## The exception indicates a bug that can be avoided.
+## The exception indicates a bug that can be avoided
 - `System.AccessViolationException`
 - `System.AppDomainUnloadedException`
 - `System.ArgumentException`
@@ -57,11 +57,11 @@ The analyzer discourages catching of some .NET Framework exceptions.
 - `System.Windows.Automation.ElementNotEnabledException`
 - `System.Windows.ResourceReferenceKeyNotFoundException`
 
-## The exception represents an unrecoverable state.
+## The exception represents an unrecoverable state
 - `System.OutOfMemoryException`
 - `System.StackOverflowException`
 
-## The exception should not be used in any way.
+## The exception should not be used in any way
 - `Microsoft.JScript.BreakOutOfFinally`
 - `Microsoft.JScript.CmdLineException`
 - `Microsoft.JScript.ContinueOutOfFinally`

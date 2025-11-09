@@ -2,7 +2,7 @@
 
 The analyzer discourages throwing of some .NET Framework exceptions.
 
-## A more specific exception should be used.
+## A more specific exception should be used
 - `System.ApplicationException`
 - `System.ComponentModel.WarningException`
 - `System.Data.EntityException`
@@ -18,7 +18,7 @@ The analyzer discourages throwing of some .NET Framework exceptions.
 - `System.Runtime.DurableInstancing.InstancePersistenceException`
 - `System.SystemException`
 
-## The exception should not be used in any way.
+## The exception should not be used in any way
 - `Microsoft.JScript.BreakOutOfFinally`
 - `Microsoft.JScript.CmdLineException`
 - `Microsoft.JScript.ContinueOutOfFinally`
@@ -31,7 +31,7 @@ The analyzer discourages throwing of some .NET Framework exceptions.
 - `Microsoft.VisualBasic.CompilerServices.InternalErrorException`
 - `System.Net.Mail.SmtpFailedRecipientsException`
 
-## The exception should only be thrown by the .NET Configuration API.
+## The exception should only be thrown by the .NET Configuration API
 - `System.Configuration.ConfigurationErrorsException`
 - `System.Configuration.ConfigurationException`
 - `System.Configuration.Provider.ProviderException`
@@ -39,14 +39,14 @@ The analyzer discourages throwing of some .NET Framework exceptions.
 - `System.Configuration.SettingsPropertyNotFoundException`
 - `System.Configuration.SettingsPropertyWrongTypeException`
 
-## The exception should only be thrown by the ADO API.
+## The exception should only be thrown by the ADO API
 - `System.Data.DataException`
 - `System.Data.Odbc.OdbcException`
 - `System.Data.OleDb.OleDbException`
 - `System.Data.OracleClient.OracleException`
 - `System.Data.SqlClient.SqlException`
 
-## The exception should only be thrown by the ClickOnce API.
+## The exception should only be thrown by the ClickOnce API
 - `System.Deployment.Application.CompatibleFrameworkMissingException`
 - `System.Deployment.Application.DependentPlatformMissingException`
 - `System.Deployment.Application.DeploymentDownloadException`
@@ -55,7 +55,7 @@ The analyzer discourages throwing of some .NET Framework exceptions.
 - `System.Deployment.Application.SupportedRuntimeMissingException`
 - `System.Deployment.Application.TrustNotGrantedException`
 
-## The exception should only be thrown by the CLR.
+## The exception should only be thrown by the CLR
 - `Microsoft.CSharp.RuntimeBinder.RuntimeBinderException`
 - `Microsoft.CSharp.RuntimeBinder.RuntimeBinderInternalCompilerException`
 - `System.AccessViolationException`
@@ -107,49 +107,59 @@ The analyzer discourages throwing of some .NET Framework exceptions.
 - `System.TypeLoadException`
 - `System.TypeUnloadedException`
 
-## The exception should only be thrown by the compression engine.
+## The exception should only be thrown by the compression engine
 - `System.IO.Compression.ZLibException`
 
-## The exception should only be thrown by the MEF API.
+## The exception should only be thrown by the MEF API
 - `System.ComponentModel.Composition.ChangeRejectedException`
 - `System.ComponentModel.Composition.CompositionContractMismatchException`
 - `System.ComponentModel.Composition.CompositionException`
 - `System.ComponentModel.Composition.ImportCardinalityMismatchException`
 - `System.ComponentModel.Composition.Primitives.ComposablePartException`
 
-## The exception should only be thrown by the Message Queue API.
+## The exception should only be thrown by the Message Queue API
 - `System.Messaging.MessageQueueException`
 
-## The exception should only be thrown by the MSBuild engine.
+## The exception should only be thrown by the MSBuild engine
 - `Microsoft.Build.BuildEngine.InternalLoggerException`
 - `Microsoft.Build.BuildEngine.RemoteErrorException`
 - `Microsoft.Build.Exceptions.InternalLoggerException`
 
-## The exception should only be thrown by the Reflection API.
+## The exception should only be thrown by the Reflection API
 - `System.Reflection.AmbiguousMatchException`
 - `System.Reflection.ReflectionTypeLoadException`
 - `System.Reflection.TargetException`
 - `System.Reflection.TargetInvocationException`
 - `System.Reflection.TargetParameterCountException`
 
-## The exception should only be thrown by the Remoting API.
+## The exception should only be thrown by the Remoting API
 - `System.Runtime.Remoting.MetadataServices.SUDSGeneratorException`
 - `System.Runtime.Remoting.MetadataServices.SUDSParserException`
 
-## The exception should only be thrown by the SQL Server API.
+## The exception should only be thrown by the SQL Server API
 - `Microsoft.SqlServer.Server.InvalidUdtException`
 
-## The exception should only be thrown by the TPL API.
+## The exception should only be thrown by the TPL API
 - `System.AggregateException`
 
-## The exception should only be thrown by the WCF API.
+## The exception should only be thrown by the WCF API
 - `System.IdentityModel.Selectors.CardSpaceException`
 
-## The exception should only be thrown by the WPF API.
+## The exception should only be thrown by the WPF API
 - `System.Windows.Markup.XamlParseException`
 - `System.Windows.Media.Animation.AnimationException`
 
-## The exception uses non-generic collections.
+## The exception should only be thrown by the WinUI API
+- `Microsoft.UI.Xaml.Automation.ElementNotAvailableException`
+- `Microsoft.UI.Xaml.Automation.ElementNotEnabledException`
+- `Microsoft.UI.Xaml.LayoutCycleException`
+- `Microsoft.UI.Xaml.Markup.XamlParseException`
+- `Windows.UI.Xaml.Automation.ElementNotAvailableException`
+- `Windows.UI.Xaml.Automation.ElementNotEnabledException`
+- `Windows.UI.Xaml.LayoutCycleException`
+- `Windows.UI.Xaml.Markup.XamlParseException`
+
+## The exception uses non-generic collections
 - `System.ComponentModel.Design.ExceptionCollection`
 
 > [!NOTE]
