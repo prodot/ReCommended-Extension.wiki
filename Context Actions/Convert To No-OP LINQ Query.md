@@ -1,4 +1,4 @@
-﻿Converts `IEnumerable<T>` expressions to no-op LINQ queries.
+﻿Converts `IEnumerable<T>` or `IAsyncEnumerable<T>` expressions to no-op LINQ queries.
 
 Applies to:
 

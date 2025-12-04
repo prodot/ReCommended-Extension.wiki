@@ -25,7 +25,7 @@ Suggests replacing expressions with equivalent expressions that are more readabl
 * `DateTime`
 * `DateTimeOffset`
 * `DateOnly`
-* `TimeOnly
+* `TimeOnly`
 * `Enumerable` (LINQ)
 
 > [!TIP]
